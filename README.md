@@ -2,7 +2,9 @@
 
 ## 赞助商 / Sponsors
 
-免费不意味着开发没有成本。感谢 **FastAI** 的模型赞助，让我能持续维护项目、开发新功能。
+如果你正在寻找稳定、实惠的 AI 模型中转服务，可以看看 [FastAI](https://www.fastaitoken.com/register?aff=BF9KNKFHX725&promo=WSSFK&utm=github-profile)。它支持 DeepSeek、GLM、Kimi、GPT、Claude 等模型，也提供图片与视频生成能力；国模分组采用大厂自部署模型，注册即送 3 美元体验金。
+
+通过上方链接注册或充值，作者会获得返利，用于继续维护本项目。
 
 <table>
 <tr>
